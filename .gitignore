@@ -1,0 +1,8 @@
+desktop.ini
+node_modules/
+dist/
+stage/
+src-tauri/target/
+src-tauri/gen/
+*.log
+/FestinaLente.exe
